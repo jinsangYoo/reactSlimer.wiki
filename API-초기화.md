@@ -9,7 +9,7 @@
 # SDK 초기화 하기
 
 - App.tsx 에서 `초기화`하기:
-- `YOUR_ACECOUNTER_GCODE` 는 [에이스카운터](https://www.acecounter.com)에서 **안드로이드/아이폰 모바일 앱 서비스로 할당 받은 GCODE를** `string` 타입으로 입력하시면 됩니다.
+- `YOUR_ACECOUNTER_GCODE` 는 [에이스카운터](https://www.acecounter.com)에서 **모바일 앱(App) 분석으로 할당 받은 GCODE를** `string` 타입으로 입력하시면 됩니다.
   - `Platform.OS` 에 따라 GCODE를 선택할 수 있도록 합니다.
 
 ### App.tsx 또는 App root components에 **SDK 초기화 함수 삽입**
