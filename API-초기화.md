@@ -14,23 +14,22 @@
 
 ### App.tsx 또는 App root components에 **SDK 초기화 함수 삽입**
 
-```typescript
+```js
 const App = () => {
   useLayoutEffect(() => {
     const _config = AceConfiguration.init('YOUR_ACECOUNTER_GCODE')
     ACS.configure(_config)
-      .then(response => {
+      .then((response) => {
         console.log('SDK Promise 초기화::in then!!')
         console.log('response: ' + JSON.stringify(response))
-        console.log(
-          'ACS.getDetail(): ' + JSON.stringify(ACS.getDetail()),
-        )
+        console.log('ACS.getDetail(): ' + JSON.stringify(ACS.getDetail()))
       })
-      .catch(err => {
+      .catch((err) => {
         console.log('SDK Promise 초기화::in reject!!')
         console.log('err: ' + JSON.stringify(err))
       })
   }, [])
+}
 ```
 
 ---
@@ -44,7 +43,7 @@ const App = () => {
 
 ### 메서드
 
-```typescript
+```js
 static configure(value: AceConfiguration, callback: (error?: Error, result?: ACEResponseToCaller) => void): void;
 static configure(value: AceConfiguration): Promise<ACEResponseToCaller>;
 ```
@@ -160,7 +159,7 @@ static configure(value: AceConfiguration): Promise<ACEResponseToCaller>;
 
 ### 예제코드
 
-```typescript
+```js
 ACS.configure(_config, (error?: object, innerResult?: ACEResponseToCaller) => {
   if (error) {
     console.log('SDK CB 초기화::in error!!')
