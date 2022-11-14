@@ -49,7 +49,7 @@ yarn add reactslimer
 
 ## SDK 초기화 하기
 
-```typescript
+```js
 import {
   AceConfiguration,
   ACParams,
@@ -65,21 +65,20 @@ import {
 - `YOUR_ACECOUNTER_GCODE` 는 [에이스카운터](https://www.acecounter.com)에서 **안드로이드/아이폰 모바일 앱 서비스로 할당 받은 GCODE를** `string` 타입으로 입력하시면 됩니다.
   - `Platform.OS` 에 따라 GCODE를 선택할 수 있도록 합니다.
 
-```typescript
+```js
 const App = () => {
   useLayoutEffect(() => {
     const _config = AceConfiguration.init('YOUR_ACECOUNTER_GCODE')
     ACS.configure(_config)
-      .then(response => {
+      .then((response) => {
         console.log('SDK Promise 초기화::in then!!')
         console.log('response: ' + JSON.stringify(response))
-        console.log(
-          'ACS.getDetail(): ' + JSON.stringify(ACS.getDetail()),
-        )
+        console.log('ACS.getDetail(): ' + JSON.stringify(ACS.getDetail()))
       })
-      .catch(err => {
+      .catch((err) => {
         console.log('SDK Promise 초기화::in reject!!')
         console.log('err: ' + JSON.stringify(err))
       })
   }, [])
+}
 ```
