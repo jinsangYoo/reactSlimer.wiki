@@ -40,8 +40,9 @@ npm install @react-native-async-storage/async-storage @react-native-community/ne
 
 - 아래와 같은 오류발생시 SDK 내부에서 사용중인 플러그인을 함께 설치 해주세요
   - `Error: [@RNC/AsyncStorage]: NativeModule: AsyncStorage is null.`
-  - `Error: react-native-device-info: NativeModule.RNDeviceInfo is null. To fix this issue try these steps:`
   - `@react-native-community/netinfo: NativeModule.RNCNetInfo is null. To fix this issue try these steps:`
+  - `TypeError: Cannot read property 'getAdvertisingInfo' of null`
+  - `Error: react-native-device-info: NativeModule.RNDeviceInfo is null. To fix this issue try these steps:`
 
 ```json
 "@react-native-async-storage/async-storage": "^1.19.1",
@@ -72,7 +73,7 @@ import {
 
 ```js
 const App = () => {
-  useLayoutEffect(() => {
+  useEffect(() => {
     const _config = AceConfiguration.init('YOUR_ACECOUNTER_GCODE')
     ACS.configure(_config)
       .then((response) => {
