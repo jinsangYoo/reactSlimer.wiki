@@ -34,15 +34,20 @@ yarn add reactslimer
 
 ## SDK 의존성에 따른 함께 설치해야할 플러그인 목록
 
+```bash
+npm install @react-native-async-storage/async-storage @react-native-community/netinfo react-native-device-info@8.4.9 @sparkfabrik/react-native-idfa-aaid
+```
+
 - 아래와 같은 오류발생시 SDK 내부에서 사용중인 플러그인을 함께 설치 해주세요
   - `Error: [@RNC/AsyncStorage]: NativeModule: AsyncStorage is null.`
   - `Error: react-native-device-info: NativeModule.RNDeviceInfo is null. To fix this issue try these steps:`
   - `@react-native-community/netinfo: NativeModule.RNCNetInfo is null. To fix this issue try these steps:`
 
 ```json
-"@react-native-async-storage/async-storage": "^1.16.1",
-"react-native-device-info": "^8.4.9",
-"@react-native-community/netinfo": "^8.0.0"
+"@react-native-async-storage/async-storage": "^1.19.1",
+"@react-native-community/netinfo": "^9.4.1",
+"@sparkfabrik/react-native-idfa-aaid": "^1.0.1",
+"react-native-device-info": ">=8.4.9"
 ```
 
 ---
