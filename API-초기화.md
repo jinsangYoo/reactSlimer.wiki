@@ -36,6 +36,78 @@ const App = () => {
 
 # API 가이드
 
+### AceConfiguration
+
+- SDK 초기화시 필수, 선택 기능 설정
+
+### 메서드
+
+```js
+export type AceConfiguration = {
+  key: string,
+  platform?: ACEPlatform,
+  debug?: boolean,
+  enablePrivacyPolicy?: boolean,
+  disableToCollectAdvertisingIdentifier?: boolean,
+}
+
+init: (
+  key: string,
+  type?: ACEPlatform,
+  debug?: boolean,
+  enablePrivacyPolicy?: boolean,
+  disableToCollectAdvertisingIdentifier?: boolean
+) => AceConfiguration
+```
+
+### 매개변수
+
+- key: NHN DATA 에이스카운터에서 서비스 추가 후 발급받은 GCODE (필수)
+- platform: default 로 `ACONE` 입니다. (선택)
+  - 에이스카운터 제품 이용을 의미합니다.
+- debug: default 로 `true` 입니다. (선택)
+  - `true` 일 경우, SDK API 를 사용하면서 debug 목적의 NHN DATA 에이스카운터 서버로 전송하는 URL 등의 로그를 메트로서버, logcat, xcode console 에 표시합니다.
+  - `false` 일 경우, SDK API 를 사용하면서 최소한의 로그를 메트로서버, logcat, xcode console 에 표시합니다.
+- enablePrivacyPolicy: default 로 `false` 입니다. (선택)
+  - `true` 일 경우, [로그인/회원가입/탈퇴](./로그인-관련) API 이용시 USER ID를 `undefined_member` 문구로 대체해 NHN DATA 에이스카운터 서버로 전송합니다.
+  - `false` 일 경우, `ACParams` 객체의 `userId` 프로퍼티에 대입한 문자열을 NHN DATA 에이스카운터 서버로 전송합니다.
+  - 참고: [회원 ID별 분석 신청](https://github.com/nhn/acecounter.sdk.web/wiki/%ED%9A%8C%EC%9B%90-%EB%B6%84%EC%84%9D-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%B9%98#4-%ED%9A%8C%EC%9B%90-id%EB%B3%84-%EB%B6%84%EC%84%9D-%EC%8B%A0%EC%B2%AD)
+- disableToCollectAdvertisingIdentifier: default 로 `false` 입니다. (선택)
+  - `true` 일 경우, SDK 내부에서 광고식별자 코드를 실행하지 않습니다.
+    - [setAdvertisingIdentifier](./광고식별자-관련#setadvertisingidentifier) API 로 앱개발자가 수동으로 설정해주기 주기전까지 수집 비허용, 식별코드는 `00000000-0000-0000-0000-000000000000` 으로 간주합니다.
+  - `false` 일 경우, SDK 초기화시 1회 광고식별자 코드를 실행합니다.
+    - 광고 권한 요청 팝업창 발생 될 수 있습니다.
+
+### 예제코드
+
+```js
+const App = () => {
+  useEffect(() => {
+    const _config = AceConfiguration.init('YOUR_ACECOUNTER_GCODE')
+    _config.debug = true
+    _config.enablePrivacyPolicy = false
+    _config.disableToCollectAdvertisingIdentifier = true
+    ACS.configure(
+      _config,
+      (error?: object, innerResult?: ACEResponseToCaller) => {
+        if (error) {
+          console.log('SDK CB 초기화::in error!!')
+          console.log(`error: ${error}`)
+          console.log('innerResult: ' + JSON.stringify(innerResult))
+        } else if (innerResult) {
+          console.log('SDK CB 초기화::in innerResult!!')
+          console.log('innerResult: ' + JSON.stringify(innerResult))
+          console.log('ACS.getDetail(): ' + JSON.stringify(ACS.getDetail()))
+        } else {
+          console.log('SDK CB 초기화::finally!!')
+          console.log('error and innerResult is undefined.')
+        }
+      }
+    )
+  }, [])
+}
+```
+
 ### configure
 
 - AceConfiguration 클래스를 이용해 SDK를 초기화(필수)
