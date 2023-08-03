@@ -16,7 +16,7 @@
 
 ```js
 const App = () => {
-  useLayoutEffect(() => {
+  useEffect(() => {
     const _config = AceConfiguration.init('YOUR_ACECOUNTER_GCODE')
     ACS.configure(_config)
       .then((response) => {
