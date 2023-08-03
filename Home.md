@@ -10,8 +10,8 @@
 ## SDK 내부에서 사용하는 패키지(dependencies)
 
 - "[@react-native-async-storage/async-storage](https://www.npmjs.com/package/@react-native-async-storage/async-storage)": "1.x"
-- "[@react-native-community/netinfo](https://www.npmjs.com/package/@react-native-community/netinfo)": "9.x",
-- "[@sparkfabrik/react-native-idfa-aaid](https://www.npmjs.com/package/@sparkfabrik/react-native-idfa-aaid)": "^1.0.1",
+- "[@react-native-community/netinfo](https://www.npmjs.com/package/@react-native-community/netinfo)": "9.x"
+- "[@sparkfabrik/react-native-idfa-aaid](https://www.npmjs.com/package/@sparkfabrik/react-native-idfa-aaid)": "^1.0.1"
 - "[axios](https://www.npmjs.com/package/axios)": "^1.3.3"
 - "[events](https://www.npmjs.com/package/events)": "^3.3.0"
 - "[react-native-device-info](https://www.npmjs.com/package/react-native-device-info)": ">=8.4.9"
