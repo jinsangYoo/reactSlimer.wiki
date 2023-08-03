@@ -32,7 +32,7 @@ yarn add reactslimer
 
 ---
 
-## SDK 의존성에 따른 함께 설치해야할 플러그인 목록
+## SDK와 함께 설치해야할 플러그인 목록
 
 ```bash
 npm install @react-native-async-storage/async-storage @react-native-community/netinfo react-native-device-info@8.4.9 @sparkfabrik/react-native-idfa-aaid
