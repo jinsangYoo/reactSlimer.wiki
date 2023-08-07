@@ -24,7 +24,7 @@ yarn add reactslimer
 ```json
  "dependencies": {
     ...(중략)...
-    "reactslimer": "^0.0.289",
+    "reactslimer": "^2.9.13",
   }
 ```
 
