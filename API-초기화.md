@@ -2,6 +2,7 @@
 
 - [SDK 초기화 하기](./API-초기화#sdk-초기화-하기)
 - API 가이드
+  - [AceConfiguration](./API-초기화#aceconfiguration)
   - [configure](./API-초기화#configure)
 
 ---
