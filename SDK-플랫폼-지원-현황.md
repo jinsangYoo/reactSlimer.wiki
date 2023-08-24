@@ -13,3 +13,13 @@
 | Flutter(플러터)                                                              | 지원 계획 없음              | Flutter 기반 앱      | [구글](https://ko.wikipedia.org/wiki/플러터)                   |
 | Apache Cordova<br />(아파치 코도바, 이전명칭: PhoneGap)<br />IONIC(아이오닉) | 지원 계획 없음              |                      | [어도비 시스템즈](https://ko.wikipedia.org/wiki/아파치_코도바) |
 | Xamarin(자마린)                                                              | 지원 계획 없음              |                      | [MS](https://ko.wikipedia.org/wiki/자마린)                     |
+
+- Web 플랫폼
+
+| 플랫폼          | 현황                                                                                                                                                  | 사용 가능 환경                   | 플랫폼 기업명                                                              |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- | -------------------------------------------------------------------------- |
+| WEB SDK         | [배포중](https://github.com/nhn/acecounter.sdk.web/wiki/%EA%B3%B5%ED%86%B5-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C) | HTML, javascript 기반 웹사이트   | -                                                                          |
+| React(리액트)   | 지원 계획 없음                                                                                                                                        | React 를 CSR로 사용하는 웹사이트 | [메타](https://ko.wikipedia.org/wiki/리액트_%28자바스크립트_라이브러리%29) |
+| Angular(앵귤러) | 지원 계획 없음                                                                                                                                        |                                  | [구글](https://ko.wikipedia.org/wiki/앵귤러_%28애플리케이션_플랫폼%29)     |
+| Vue.js(뷰JS)    | 지원 계획 없음                                                                                                                                        |                                  | -                                                                          |
+| Node.js(노드JS) | 지원 계획 없음                                                                                                                                        |                                  | -                                                                          |
