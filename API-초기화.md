@@ -201,7 +201,7 @@ static configure(value: AceConfiguration): Promise<ACEResponseToCaller>;
 - 대처법
   - 정책 정보를 얻는 과정에서 SDK 비활성화가 확인된 경우
   - 아직 초기화를 안했거나, 초기화 중일 경우 비활성화 결과를 확인 할 수 있습니다.
-    - 초기화 중인 경우 초기화가 정상적으로 완료된 경우 API 사용 순서에 따라 실행되며, 추가로 결과를 회신해주지 않습니다.
+    - 초기화가 정상적으로 완료되기 전에 사용한 API들은 사용 순서에 따라 실행되며, API 실행 후 callback 결과를 회신해주지 않습니다.
   - 반복적으로 실패하는 경우 앱 재실행 바랍니다.
 
 | key      | value                         | type   | remark              |
