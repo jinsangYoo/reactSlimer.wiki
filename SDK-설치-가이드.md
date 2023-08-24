@@ -48,7 +48,7 @@ npm install @react-native-async-storage/async-storage @react-native-community/ne
 "@react-native-async-storage/async-storage": "^1.19.1",
 "@react-native-community/netinfo": "^9.4.1",
 "@sparkfabrik/react-native-idfa-aaid": "^1.0.1",
-"react-native-device-info": ">=8.4.9"
+"react-native-device-info": "^8.4.9"
 ```
 
 ---
