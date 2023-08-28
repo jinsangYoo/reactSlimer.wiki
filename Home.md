@@ -14,7 +14,7 @@
 - "[@sparkfabrik/react-native-idfa-aaid](https://www.npmjs.com/package/@sparkfabrik/react-native-idfa-aaid)": "^1.0.1"
 - "[axios](https://www.npmjs.com/package/axios)": "^1.3.3"
 - "[events](https://www.npmjs.com/package/events)": "^3.3.0"
-- "[react-native-device-info](https://www.npmjs.com/package/react-native-device-info)": ">=8.4.9"
+- "[react-native-device-info](https://www.npmjs.com/package/react-native-device-info)": "^8.4.9"
 
 ## 방화벽 설정(필수)
 
