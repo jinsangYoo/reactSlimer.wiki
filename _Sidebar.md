@@ -13,5 +13,5 @@
 - [배포 내역](./배포-내역)
 - [FAQ](./FAQ)
 - [WEB SDK](https://github.com/nhn/acecounter.sdk.web/wiki)
-- [open source license](./open-source-license)
+- [오픈소스 라이선스 정보](./오픈소스-라이선스-정보)
 - [SDK 플랫폼 지원 현황](./SDK-플랫폼-지원-현황)
